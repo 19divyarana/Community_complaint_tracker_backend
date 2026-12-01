@@ -200,18 +200,4 @@ You can also test with **Postman** or **Insomnia** using the same URLs and bodie
 | `Port 8080 already in use` | Stop the other app, or set `server.port=8081` in `application.properties` |
 | Java version errors | Make sure Eclipse is using JDK 17 or higher |
 
-## Security Note
 
-Do not hardcode or commit your Groq API key or database password. Use environment variables and add any local config files containing secrets to `.gitignore`.
-
-## Future Improvements
-
-- Authentication and role-based access (resident vs admin)
-- Email notifications on status changes
-- Image attachments for complaints
-- Pagination and sorting on list endpoints
-- Swagger / OpenAPI documentation
-
-## License
-
-Add your preferred license here (e.g. MIT).
